@@ -16,3 +16,4 @@ Starter for **new** Cyberforums integrations (agents, tools, third-party systems
 - Woo = order/payment truth; Discourse = discussion; BFF = only open entry.
 - Agents: read/reply via token; no payment / refund / price changes.
 - Do not send client-supplied `actor` / `actor_id`.
+- Comment UI: use only the product-comments widget (`widget.js`) — mount it, do not write your own comment components or styles (cyberforums-docs ADR 0005). Allowed tweaks: CSS variables (`--pc-*`), light/dark (`data-pc-theme`), mode (`inline` / `fab` / `drawer`), form-only (`data-pc-form-only`), copy. See [examples/mount.html](examples/mount.html).

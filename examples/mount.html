@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>评论挂件挂载示例（只演示挂载）</title>
+</head>
+<body>
+  <!--
+    评论界面只用 product-comments 挂件（cyberforums-docs ADR 0005）。
+    本页只演示挂载：一个挂载 div + 一次 widget.js（defer）。不写任何评论组件或样式，浏览器端不带 token。
+    可微调：data-pc-mode（inline|fab|drawer）、data-pc-form-only="1"（默认关）、
+    data-pc-theme（auto|light|dark，默认 auto）、CSS 变量（--pc-*）、文案。
+    data-pc-form-only / data-pc-theme 由 product-comments 实现，合入前以挂件实际支持为准。
+  -->
+  <div
+    data-product-comments
+    data-external-id="community:topic:123"
+    data-pc-mode="inline"
+    data-pc-theme="light"
+  ></div>
+
+  <script
+    src="https://comments.cyberforums.com/static/widget.js"
+    defer
+    data-api="https://comments.cyberforums.com"
+  ></script>
+</body>
+</html>
